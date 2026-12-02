@@ -44,4 +44,4 @@ Antisemitisma verður slongt út í allar ættir, tí tað er sexy at seta fokus
 Veruleikin er, at antisemitisma er bert ein størri trupulleiki í vesturheiminum enn muslimahatur, um jødar verða lyftir upp á eitt hægri virði enn muslimar, og tá hava vit ein trupulleika.
 
 
-Les keldu til statistik um jødar: [[1]](https://tariqacknickulous.substack.com/p/no-jews-today-are-not-oppressed)
+Les keldu til statistik í greinini: [[1]](https://tariqacknickulous.substack.com/p/no-jews-today-are-not-oppressed)

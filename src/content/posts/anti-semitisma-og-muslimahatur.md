@@ -9,8 +9,6 @@ featured: false
 tags: []
 ---
 
-ANTI-SEMITISMA ER IKKI EIN SYSTEMISKUR TRUPULLEIKI; MUSLIMAHATUR ER!
-
 Hetta uppslagið snýr seg ikki um at undirminera tær veruligu isoleraðu hendingarnar við ágangi móti jødum tí teir eru jødar; tær eiga sjálvandi at fordømast.
 
 Men tað er munur á individuellari rasismu og institutionellari rasismu, sum Carmichael og Hamilton vístu á í bókini Black Power frá 1967.

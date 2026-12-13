@@ -9,7 +9,7 @@ featured: false
 tags: []
 ---
 
-Kjaki um tilflytarar hevur í seinastuni fylt meir og meir í politiska orðaskiftinum í føroyum. Serliga vísa politikkarar og viðmerkjarar á at vit ikki mugu fáa somu gongd sum í Danmark og Svøríki.
+Kjakið um tilflytarar hevur í seinastuni fylt meir og meir í politiska orðaskiftinum í føroyum. Serliga vísa politikkarar og viðmerkjarar á at vit ikki mugu fáa somu gongd sum í Danmark og Svøríki.
 
 Men fokus í politiska kjakinum er á skeivu "gongdini".
 

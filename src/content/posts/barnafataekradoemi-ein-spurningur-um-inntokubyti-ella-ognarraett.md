@@ -9,7 +9,7 @@ featured: false
 tags: []
 ---
 
-15. desember kunngjørdi Hagstova Føroya fyrstu úrslitini úr nýggju lívskorakanningini. Tey vísa, at umleið 2.000 børn í Føroyum liva í trongum korum, og at helvtin av teimum livir í sera trongum korum.
+15\. desember kunngjørdi Hagstova Føroya fyrstu úrslitini úr nýggju lívskorakanningini. Tey vísa, at umleið 2.000 børn í Føroyum liva í trongum korum, og at helvtin av teimum livir í sera trongum korum.
 
 Dagin eftir boðaði landsstýriskvinnan í almanna- og bústaðamálum frá, at hon fer at taka stig til eitt politiskt samstarv tvørtur um floksmørk um at bøta um korini hjá barnafamiljunum. Hon vísir millum annað á leigustuðulin og á ætlanirnar um at hækka barnafrádráttin og lata fleiri familjum familjuískoyti.
 

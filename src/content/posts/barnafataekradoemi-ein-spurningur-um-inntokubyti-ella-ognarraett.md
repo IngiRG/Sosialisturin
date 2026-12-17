@@ -27,7 +27,7 @@ At eitt grundstykki hækkar í virði, tí samfelagið ger vegir, byggir skúlar
 
 Inntøkan av at ráða yvir lendinum verður nevnd jarðarrenta, og er eitt slag av tilfeingisrentu. Tilfeingisrenta er tann búskaparligi ágóðin, sum stavar frá ræðinum á einum avmarkaðum náttúrutilfeingi, heldur enn vanligari samsýning fyri arbeiði ella íløgu.
 
-Tá ið samfelagið letur leigaranum leigustuðul, kann tað bøta munandi um fíggjarstøðuna hjá leigaranum. Men tað broytir ikki tey ognarviðurskifti, sum gera tað møguligt hjá landeigaranum at fáa inntøkur av ræðinum á einum náttúrutilfeingi, og sum harvið er við til at trýsta prísin á leigubústøðum upp.
+Tá ið samfelagið letur leigaranum leigustuðul, kann tað bøta munandi um fíggjarstøðuna hjá leigaranum. Men tað broytir ikki tey ognarviðurskifti, sum gera tað møguligt hjá lendiseigaranum at fáa inntøkur av ræðinum á einum náttúrutilfeingi, og sum harvið er við til at trýsta prísin á leigubústøðum upp.
 
 ## Ognarrættur og vald
 

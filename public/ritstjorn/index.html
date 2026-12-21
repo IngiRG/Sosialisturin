@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="fo">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#9d1c20">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; font-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Ritstjórn — Sosialisturin</title>
+  <link rel="icon" href="../favicon.svg">
+  <link rel="stylesheet" href="editor.css">
+  <script defer src="vendor/marked.umd.js"></script>
+  <script defer src="editor.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="identity"><a class="brand" href="https://sosialistur.info/" target="_blank" rel="noopener noreferrer">SOSIALISTURIN<span>.</span></a><span class="masthead-divider"></span><span class="desk">Ritstjórn</span></div>
+    <div class="header-actions">
+      <button id="theme" class="button icon-button" type="button" aria-label="Skift litbrigdi" title="Skift litbrigdi">◐</button>
+      <button id="import-button" class="button" type="button">Innles .md</button>
+      <button id="download" class="button primary" type="button"><span aria-hidden="true">↓</span> Tak niður .md</button>
+      <input id="import-file" class="sr-only" type="file" accept=".md,.markdown,text/markdown,text/plain" hidden>
+    </div>
+  </header>
+  <div class="workspace">
+    <aside class="library" aria-label="Útkøst">
+      <div class="library-head"><div class="label-small">Míni útkøst</div><button id="new-draft" class="button new-button" type="button"><span aria-hidden="true">+</span> Nýggj grein</button></div>
+      <div id="drafts" class="draft-list"></div>
+      <div class="library-foot">
+        <p><span class="privacy-dot"></span> Goymt á hesi eind</p>
+        <span>Útkøst verða ikki útgivin sjálvvirkandi.</span>
+        <a href="https://github.com/IngiRG/Sosialisturin/tree/main/src/content/posts" target="_blank" rel="noopener noreferrer">Lat greinarnar á GitHub upp ↗</a>
+      </div>
+    </aside>
+    <main class="workbench" aria-label="Greinaritil">
+      <div class="workbench-head">
+        <div class="document-name"><span class="document-symbol" aria-hidden="true">¶</span><div><h1 id="current-heading">Nýggj grein</h1><p id="save-status" role="status" aria-live="polite">Klár at skriva</p></div></div>
+        <div class="views" role="group" aria-label="Sýn">
+          <button type="button" data-view="edit" aria-pressed="false">Skriva</button>
+          <button type="button" data-view="split" aria-pressed="true">Bæði</button>
+          <button type="button" data-view="preview" aria-pressed="false">Undansýning</button>
+        </div>
+      </div>
+      <div id="panes" class="panes" data-view="split">
+        <section class="compose" aria-label="Grein og upplýsingar">
+          <form id="article-form" novalidate>
+            <div class="frontmatter">
+              <div class="field title-field">
+                <label for="title">Heiti</label>
+                <input id="title" type="text" placeholder="Heiti á greinini" autocomplete="off" required>
+              </div>
+              <div class="field">
+                <label for="description">Inngangur / stutt lýsing</label>
+                <textarea id="description" rows="2" placeholder="Stutt lýsing av greinini…"></textarea>
+              </div>
+              <div class="meta-grid">
+                <div class="field">
+                  <label for="kind">Bólkur</label>
+                  <select id="kind">
+                    <option value="Tíðindi">Tíðindi</option>
+                    <option value="Ástøði">Ástøði</option>
+                    <option value="Lesarabrøv">Lesarabrøv</option>
+                    <option value="Poddvarp">Poddvarp</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="author">Høvundur</label>
+                  <input id="author" type="text" autocomplete="off" placeholder="Sosialisturin">
+                </div>
+                <div class="field">
+                  <label for="date">Dagfesting</label>
+                  <input id="date" type="date" required>
+                </div>
+                <div class="field">
+                  <label for="slug">Fílunavn</label>
+                  <div class="slug-field"><input id="slug" type="text" spellcheck="false" autocomplete="off" aria-describedby="slug-hint" placeholder="nyggj-grein"><span>.md</span><button id="auto-slug" class="inline-button" type="button" title="Ger fílunavn sjálvvirkandi" aria-label="Ger fílunavn sjálvvirkandi">↻</button></div>
+                  <small id="slug-hint" class="sr-only">Fílunavnið verður slóðin til greinina.</small>
+                </div>
+              </div>
+              <details id="more" class="more-fields">
+                <summary>Fleiri upplýsingar <span>Mynd, evni, forsíða</span></summary>
+                <div class="extra-fields">
+                  <div class="field" id="section-field"><label for="section">Undirbólkur</label><input id="section" list="sections" placeholder="Valfrítt"><datalist id="sections"><option value="Altjóða"><option value="Sosialistiskt ástøði"></datalist></div>
+                  <div class="field"><label for="image">Mynd til greinartrýni</label><input id="image" type="text" spellcheck="false" placeholder="/mynd.webp"><small>Legg myndina í <code>public/</code> á GitHub.</small></div>
+                  <div class="field"><label for="tags">Evni (eitt á hvørjari reglu)</label><textarea id="tags" rows="2" placeholder="búskapur&#10;arbeiðslív"></textarea></div>
+                  <div class="field"><label for="timestamp">Neyv útgávutíð (valfrítt)</label><input id="timestamp" type="text" spellcheck="false" placeholder="2026-12-21T12:00:00+00:00"><small>ISO-tíð við tíðarøki; dagurin skal samsvara við dagfestingina.</small></div>
+                  <div id="podcast-fields" class="meta-grid" hidden>
+                    <div class="field"><label for="mediaUrl">Ljóðslóð</label><input id="mediaUrl" type="text" spellcheck="false" placeholder="https://…"></div>
+                    <div class="field"><label for="duration">Longd</label><input id="duration" type="text" placeholder="45 min"></div>
+                  </div>
+                  <label class="check"><input id="featured" type="checkbox"> Høvuðsgrein á forsíðuni</label>
+                </div>
+              </details>
+            </div>
+            <div class="writing-area">
+              <div class="writing-head"><label for="body">Grein</label><span id="counts">0 orð · 0 tekn</span></div>
+              <div class="toolbar" role="group" aria-label="Markdown amboð">
+                <button type="button" data-format="bold" title="Feit skrift (Ctrl+B)" aria-label="Feit skrift"><b>B</b></button>
+                <button type="button" data-format="italic" title="Skáskrift (Ctrl+I)" aria-label="Skáskrift"><i>I</i></button>
+                <button type="button" data-format="h2" title="Millumheiti" aria-label="Millumheiti">H2</button>
+                <span class="tool-divider"></span>
+                <button type="button" data-format="bullet" title="Punktlisti" aria-label="Punktlisti">• —</button>
+                <button type="button" data-format="number" title="Talmerktur listi" aria-label="Talmerktur listi">1.</button>
+                <button type="button" data-format="quote" title="Endurgeving" aria-label="Endurgeving">❝</button>
+                <span class="tool-divider"></span>
+                <button type="button" data-format="link" title="Slóð" aria-label="Slóð">↗</button>
+                <button type="button" data-format="image" title="Mynd í grein" aria-label="Mynd í grein">▧</button>
+                <button type="button" data-format="code" title="Kota" aria-label="Kota">&lt;/&gt;</button>
+                <button type="button" data-format="rule" title="Skil" aria-label="Skil">―</button>
+              </div>
+              <textarea id="body" placeholder="Skriva greinina her…" spellcheck="true" rows="15"></textarea>
+              <div class="writing-foot"><span>Markdown</span><button id="copy" type="button" class="text-button">Avrita Markdown</button></div>
+            </div>
+          </form>
+        </section>
+        <section class="preview-pane" aria-label="Undansýning">
+          <div class="preview-head"><div class="preview-tabs" role="group" aria-label="Slag av undansýning"><button type="button" data-preview="article" aria-pressed="true">Grein</button><button type="button" data-preview="source" aria-pressed="false">Markdown</button></div><span class="live"><span></span> Beinleiðis</span></div>
+          <div id="article-preview" class="preview-paper">
+            <article aria-label="Undansýning av grein">
+              <p id="preview-category" class="eyebrow">Tíðindi</p>
+              <h2 id="preview-title">Heiti á greinini</h2>
+              <p id="preview-description" class="dek">Stutt lýsing av greinini</p>
+              <div class="byline"><strong id="preview-author">Sosialisturin</strong><span id="preview-date"></span><span id="preview-duration" hidden></span></div>
+              <div id="audio-note" class="preview-note" hidden>Ljóðspælari verður vístur í útgivnu greinini.</div>
+              <div id="preview-body" class="prose"></div>
+              <div class="article-end"><span>S</span> Sosialisturin</div>
+            </article>
+          </div>
+          <div id="source-preview" class="source" hidden><pre id="markdown-output" tabindex="0"></pre></div>
+          <div class="preview-foot"><span>Undansýning av sniðinum á síðuni</span><button id="delete-draft" type="button" class="text-button danger">Strika útkast</button></div>
+        </section>
+      </div>
+    </main>
+  </div>
+  <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+  <dialog id="delete-dialog"><h2>Strika útkast?</h2><p>Hetta strikar útkastið á hesi eind. Niðurtiknar fílur broytast ikki.</p><div class="dialog-actions"><button id="cancel-delete" type="button" class="button">Angra</button><button id="confirm-delete" type="button" class="button primary">Strika</button></div></dialog>
+</body>
+</html>

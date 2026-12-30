@@ -20,7 +20,7 @@ At Kuba skal menna hernaðarútgerð er ein defensiv avgerð, og hevur Kuba full
 
 Amerikanski staturin er ov ofta sloppin snikkaleysur frá at agera uttan fyri altjóðarætt. Tann  vøksturin í multipolariteti sum vit hava sæð seinastu áratíggjuni, ger mun, men tann enn skeiklaða globala maktfordeilingin, loyvir júst einum terrorstati sum USA at sleppa undan ábyrgd.
 
-Fleiri heimsleiðarar hava fordømt álopið á Kuba, men tíðin er búgvin at gera meira enn tað. Øll lond eiga at standa við kubanska fólkinum um at standa ímóti amerikanska terrorstatinum. Eftir yvir 70 ár við amerikanskari óprovokeraðari, ólógligari og einsæris aggressión móti óseka fólkinum í Kuba, hava øll lond og allir altjóða stovnar skyldu at fordøma og agera fyri at forða amerikanska statinum í ólógligu herferðini.
+Fleiri heimsleiðarar hava fordømt álopið á Kuba, men tíðin er búgvin at gera meira enn tað. Øll lond eiga at standa við kubanska fólkinum um at standa ímóti amerikanska terrorstatinum. Eftir næstan 70 ár við amerikanskari óprovokeraðari, ólógligari og einsæris aggressión móti óseka fólkinum í Kuba, hava øll lond og allir altjóða stovnar skyldu at fordøma og agera fyri at forða amerikanska statinum í ólógligu herferðini.
 
 Frælsi til Kuba!
 

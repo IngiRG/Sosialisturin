@@ -1,5 +1,5 @@
 ---
-title: "Kubanska kollveltingin: stuðul og mótstøða - ein longri greining"
+title: "Kubanska kollveltingin: stuðul og mótstøða - ein longri viðmerking"
 description: "Vesturlendskir miðlar, politikkarar og greinarar hava í hesum døgum úr at gera at hvítvaska amerikanska imperialistiska terrorismu. Fordømingarnar sum hoyrast eru lunkaðir kritikkir av ólógliga bumbuálopinum, sum samstundis eru kryddaðir við grovum misskiljingum um kubansku samfelagsskipanina, hennara stuðlar og mótstøðufólk."
 date: "2026-12-30"
 category: "Tíðindi"

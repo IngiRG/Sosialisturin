@@ -20,7 +20,7 @@ Eftir at nationalistiska og sosialistiska kollveltingin sigraði í 1959 á fasi
 
 Í 1962 fekk Kuba missilir frá Sovietsamveldinum, sum Kuba sjálvandi hevði rætt til, fyri at verja seg móti uppíblanding uttanífrá. Ein defensiv avgerð varð skjótt skýrd svaklig í øllum vesturheiminum.
 
-Í 1960 setti amerikanski staturin eitt embargo í verk móti Kuba, sum var beinleiðis ætlað at kvala búskapin og at skapa ónøgd millum fólkið. Hesar sanktiónirnar og blokadurnar eru yvir seinastu 70 árini vorðnar herdar fer eftir fer, og er Kuba eitt av mest sanktionera londum; ikki av ST ella øðrum londum, men einsæris av USA. Í einum upplatnum skrivið hjá amerikanska statinum frá 1960 verður viðgingið, at:
+Í 1960 setti amerikanski staturin eitt embargo í verk móti Kuba, sum var beinleiðis ætlað at kvala búskapin og at skapa ónøgd millum fólkið. Hesar sanktiónirnar og blokadurnar eru yvir seinastu næstan 70 árini vorðnar herdar fer eftir fer, og er Kuba eitt av mest sanktionera londum; ikki av ST ella øðrum londum, men einsæris av USA. Í einum upplatnum skrivið hjá amerikanska statinum frá 1960 verður viðgingið, at:
 
 "The majority of Cubans support Castro (the lowest estimate I have seen is 50 percent)."[1]
 

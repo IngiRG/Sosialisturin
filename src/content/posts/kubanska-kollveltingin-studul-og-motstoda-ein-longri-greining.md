@@ -10,7 +10,7 @@ tags: []
 
 Allar skipanir sum menniskju nakrantíð hava skapt, hava havt stuðlar og mótstøðufólk. Ongin skipan kann finnast uttan báðar hesar partar. Tað er tí vist, at kubanska skipanin hevur stuðlar og mótstøðufólk sum allar aðrar. Tí er tann rætti spurningurin ikki um henda skipanin hevur mótstøðufólk, men heldur um hvørji tey eru og hvat byrtir undir tann kritikkin av skipanini sum tey nú einaferð hava.
 
-Vesturlendskir miðlar hava seinastu dagarnar tosa nógv við burturfluttar kubanar í Miami í USA. Miðladækningurin hevur veri ógvuliga dálkaðar við teirra útsagnum. Kubanar í Miami hava allir tað til felags at teir hava vent kollveltingini bakið, tí er greitt, áðrenn ein Kubani í Miami hevur sagt sína meining, at hon helst verður negativ um kubansku skipanina, og feirandi um amerikonsku álopini.
+Vesturlendskir miðlar hava seinastu dagarnar tosa nógv við burturfluttar kubanar í Miami í USA. Miðladækningurin hevur veri ógvuliga dálkaður við teirra útsagnum. Kubanar í Miami hava allir tað til felags at teir hava vent kollveltingini bakið, tí er greitt, áðrenn ein Kubani í Miami hevur sagt sína meining, at hon helst verður negativ um kubansku skipanina, og feirandi um amerikonsku álopini.
 
 Fyrsta bylgjan við burturflytarum eftir at kollveltingin sigraði í 1959 vóru landeigarar, fyritøkueigarar, og tey hvørs familja hevði uppbygt eitt ávíst ríkidømi frá trælahaldi og/ella útnyttingini av kubanska arbeiðaranum. Hesi fara sjálvandi at hava eina negativa fatan av tí skipanini, sum kravdi umfordeiling av teirra ríkidømi.
 
